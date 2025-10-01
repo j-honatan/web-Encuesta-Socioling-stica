@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encuesta Sociolingüística Ancestral</title>
+    <link rel="stylesheet" href="styles.css">
+    <link type="text/css" rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+    <header>
+        <h1>Encuesta Sociolingüística</h1>
+        <p>Documento para la preservación y fortalecimiento de las lenguas originarias</p>
+    </header>
+
+    <main>
+        <section id="general-data" class="card primary-card">
+            <h2>🏷️ Datos de Identificación</h2>
+            <div class="field-group">
+                <label>ENCUESTA N.º:</label> <input type="text">
+                <label>ENCUESTADOR N.º:</label> <input type="text">
+            </div>
+            <div class="field-group">
+                <label>Departamento:</label> <input type="text">
+                <label>Municipio:</label> <input type="text">
+                <label>Zona:</label> <input type="text" class="short">
+            </div>
+            <div class="field-group full-width">
+                <label>Territorio ancestral/Resguardo:</label> <input type="text" class="large">
+                <label>Vereda/Comunidad:</label> <input type="text" class="large">
+            </div>
+        </section>
+
+        <section id="personal-data" class="card">
+            <h2>👤 Datos Personales del Encuestado</h2>
+            <div class="field-group full-width">
+                <label>Nombres y Apellidos:</label> <input type="text" class="extra-large">
+            </div>
+            <div class="field-group">
+                <label>Cédula:</label> <input type="text">
+                <label>Edad:</label> <input type="number" class="tiny">
+            </div>
+            
+            <div class="question-block">
+                <p class="question-title">Identidad de Género</p>
+                <div class="options-inline">
+                    <label><input type="radio" name="genero"> Hombre</label>
+                    <label><input type="radio" name="genero"> Mujer</label>
+                    <label><input type="radio" name="genero"> Otro <input type="text" class="short" placeholder="¿Cuál?"></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-title">Lugar y Fecha de nacimiento:</p>
+                <div class="options-inline">
+                    <label>Día: <input type="number" class="tiny"></label>
+                    <label>Mes: <input type="number" class="tiny"></label>
+                    <label>Año: <input type="number" class="tiny"></label>
+                    <label>Lugar: <input type="text" class="short"></label>
+                </div>
+            </div>
+            
+            <p class="question-title">¿Cuál es su lugar de residencia actual?</p>
+            <div class="field-group full-width">
+                <label>Departamento:</label> <input type="text">
+                <label>Municipio:</label> <input type="text">
+            </div>
+            <div class="field-group full-width">
+                <label>Territorio ancestral/Resguardo:</label> <input type="text" class="large">
+                <label>Vereda/Comunidad:</label> <input type="text" class="large">
+            </div>
+
+            <div class="question-block">
+                <p class="question-title">Estado Civil:</p>
+                <div class="options-inline">
+                    <label><input type="radio" name="civil"> Soltero(a)</label>
+                    <label><input type="radio" name="civil"> Casado(a)</label>
+                    <label><input type="radio" name="civil"> Unión libre</label>
+                    <label><input type="radio" name="civil"> Separado(a)</label>
+                    <label><input type="radio" name="civil"> Viudo(a)</label>
+                </div>
+            </div>
+        </section>
+
+        <section id="formation-labor" class="card">
+
+            <div class="question-block">
+                <p class="question-title">¿En qué proceso de formación no escolarizado ha participado para potencializar sus dones?</p>
+                <div class="options-grid">
+                    <label><input type="checkbox"> Procesos de formación cultural para el cuidado y maduración de las semillas</label>
+                    <label><input type="checkbox"> Guardia</label>
+                    <label><input type="checkbox"> Mujeres</label>
+                    <label><input type="checkbox"> Jóvenes</label>
+                    <label><input type="checkbox"> Procesos de formación artísticos culturales</label>
+                    <label><input type="checkbox"> Procesos de investigación propia</label>
+                    <label><input type="checkbox"> Procesos de formación política</label>
+                    <label><input type="checkbox"> Procesos de formación cultural</label>
+                    <label><input type="checkbox"> Procesos que dinamizan las lenguas originarias</label>
+                    <label><input type="checkbox"> ¿Otro? <input type="text" class="short" placeholder="¿Cuál?"></label>
+                </div>
+            </div>
+            
+            <div class="question-block">
+                <p class="question-title">¿Qué grado de escolaridad tiene?</p>
+                <div class="options-grid">
+                    <label><input type="checkbox"> Primaria sin terminar</label>
+                    <label><input type="checkbox"> Primaria</label>
+                    <label><input type="checkbox"> Secundaria</label>
+                    <label><input type="checkbox"> Técnicos</label>
+                    <label><input type="checkbox"> Universitarios</label>
+                    <label><input type="checkbox"> Posgrado</label>
+                    <label><input type="checkbox"> No sabe/No responde</label>
+                </div>
+            </div>
+            
+            <div class="question-block">
+                <p class="question-title">¿Cuál es la labor que ejerce cotidianamente?:</p>
+                <div class="options-grid">
+                    <label><input type="checkbox"> Cultivo de alimentos propios</label>
+                    <label><input type="checkbox"> Autoridad territorial</label>
+                    <label><input type="checkbox"> Cuidado de la familia</label>
+                    <label><input type="checkbox"> Dinamizador(ra) (programa o sistema propio) <input type="text" class="short"></label>
+                    <label><input type="checkbox"> Estudiante</label>
+                    <label><input type="checkbox"> Otras labores culturales y/o comunitarias <input type="text" class="short"></label>
+                    <label><input type="checkbox"> Economías propias <input type="text" class="short"></label>
+                    <label><input type="checkbox"> Otro <input type="text" class="short"></label>
+                </div>
+            </div>
+            
+            <div class="question-block">
+                <p class="question-title">¿Pertenece usted a algún proceso organizativo dentro del territorio y/o comunidad?</p>
+                <div class="options-grid">
+                    <label><input type="checkbox"> Autoridad territorial</label>
+                    <label><input type="checkbox"> Consejo de mayores/taitas</label>
+                    <label><input type="checkbox"> Consejos y/o comité de justicia</label>
+                    <label><input type="checkbox"> Consejo y/o comité de economías propias</label>
+                    <label><input type="checkbox"> Consejo y/o comité de mujeres</label>
+                    <label><input type="checkbox"> Consejo y/o comité de educación</label>
+                    <label><input type="checkbox"> Consejo y/o comité de salud</label>
+                    <label><input type="checkbox"> Consejo y/o comité de cultura</label>
+                    <label><input type="checkbox"> Consejo y/o comité de territorio</label>
+                    <label><input type="checkbox"> Guardia Indígena</label>
+                    <label><input type="checkbox"> Jóvenes</label>
+                    <label><input type="checkbox"> Sabedores de la medicina tradicional</label>
+                </div>
+            </div>
+        </section>
+
+        <section id="language-family" class="card">  
+            <div class="question-block">
+                <p class="question-title">1. ¿Cuál es su lengua originaria?</p>
+                <div class="options-grid">
+                    <label><input type="radio" name="lengua-orig"> Nasa yuwe</label>
+                    <label><input type="radio" name="lengua-orig"> Sia pedee</label>
+                    <label><input type="radio" name="lengua-orig"> Inga</label>
+                    <label><input type="radio" name="lengua-orig"> Namuy wam</label>
+                    <label><input type="radio" name="lengua-orig"> Kishu Wam</label>
+                    <label><input type="radio" name="lengua-orig"> Ampiu Wam</label>
+                    <label><input type="radio" name="lengua-orig"> Namtrik</label>
+                    <label><input type="radio" name="lengua-orig"> Otra <input type="text" class="short" placeholder="¿Cuál?"></label>
+                </div>
+            </div>
+            
+            <div class="question-block">
+                <p class="question-title">2. ¿Habla usted alguna otra lengua con el nivel suficiente como para mantener una conversación fluida?</p>
+                <div class="options-grid">
+                    <label><input type="checkbox"> Nasa yuwe</label>
+                    <label><input type="checkbox"> Sia pedee</label>
+                    <label><input type="checkbox"> Inga</label>
+                    <label><input type="checkbox"> Namuy wam</label>
+                    <label><input type="checkbox"> Kishu Wam</label>
+                    <label><input type="checkbox"> Ampiu Wam</label>
+                    <label><input type="checkbox"> Namtrik</label>
+                    <label><input type="checkbox"> Español</label>
+                    <label><input type="checkbox"> Otra <input type="text" class="short" placeholder="¿Cuál?"></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-title">3. ¿Tiene usted hijos(as)?</p>
+                <div class="options-inline">
+                    <label><input type="radio" name="hijos"> Sí</label>
+                    <label><input type="radio" name="hijos"> No</label>
+                </div>
+            </div>
+            
+            <div class="question-block">
+                <p class="question-title">4. ¿Qué edad tienen sus hijos/hijas? (Indique la edad de hasta 12 hijos)</p>
+                <div class="options-grid age-grid">
+                    <label>Hijo 1: <input type="number" class="tiny"></label>
+                    <label>Hijo 2: <input type="number" class="tiny"></label>
+                    <label>Hijo 3: <input type="number" class="tiny"></label>
+                    <label>Hijo 4: <input type="number" class="tiny"></label>
+                    <label>Hijo 5: <input type="number" class="tiny"></label>
+                    <label>Hijo 6: <input type="number" class="tiny"></label>
+                    <label>Hijo 7: <input type="number" class="tiny"></label>
+                    <label>Hijo 8: <input type="number" class="tiny"></label>
+                    <label>Hijo 9: <input type="number" class="tiny"></label>
+                    <label>Hijo 10: <input type="number" class="tiny"></label>
+                    <label>Hijo 11: <input type="number" class="tiny"></label>
+                    <label>Hijo 12: <input type="number" class="tiny"></label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-title">5. ¿Sus hijos(as) hablan su lengua originaria? &nbsp; | &nbsp; 6. ¿Dejaron de hablar la lengua al ingresar a la institución educativa?</p>
+                <div class="table-scroll">
+                    <table class="children-language-table">
+                        <thead>
+                            <tr>
+                                <th>Hijo</th>
+                                <th colspan="3">5. ¿Habla la lengua?</th>
+                                <th colspan="2">6. Dejó de hablar por institución?</th>
+                            </tr>
+                            <tr>
+                                <th></th>
+                                <th>Sí</th>
+                                <th>No</th>
+                                <th>¿Cuál?</th>
+                                <th>Sí</th>
+                                <th>No</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>1</td><td><input type="radio" name="h1-q5"></td><td><input type="radio" name="h1-q5"></td><td><input type="text" class="tiny-table-input"></td><td><input type="radio" name="h1-q6"></td><td><input type="radio" name="h1-q6"></td></tr>
+                            <tr><td>2</td><td><input type="radio" name="h2-q5"></td><td><input type="radio" name="h2-q5"></td><td><input type="text" class="tiny-table-input"></td><td><input type="radio" name="h2-q6"></td><td><input type="radio" name="h2-q6"></td></tr>
+                            <tr><td>3</td><td><input type="radio" name="h3-q5"></td><td><input type="radio" name="h3-q5"></td><td><input type="text" class="tiny-table-input"></td><td><input type="radio" name="h3-q6"></td><td><input type="radio" name="h3-q6"></td></tr>
+                            <tr><td>4</td><td><input type="radio" name="h4-q5"></td><td><input type="radio" name="h4-q5"></td><td><input type="text" class="tiny-table-input"></td><td><input type="radio" name="h4-q6"></td><td><input type="radio" name="h4-q6"></td></tr>
+                            <tr><td>5</td><td><input type="radio" name="h5-q5"></td><td><input type="radio" name="h5-q5"></td><td><input type="text" class="tiny-table-input"></td><td><input type="radio" name="h5-q6"></td><td><input type="radio" name="h5-q6"></td></tr>
+                            <tr><td>6</td><td><input type="radio" name="h6-q5"></td><td><input type="radio" name="h6-q5"></td><td><input type="text" class="tiny-table-input"></td><td><input type="radio" name="h6-q6"></td><td><input type="radio" name="h6-q6"></td></tr>
+                            <tr><td>7</td><td><input type="radio" name="h7-q5"></td><td><input type="radio" name="h7-q5"></td><td><input type="text" class="tiny-table-input"></td><td><input type="radio" name="h7-q6"></td><td><input type="radio" name="h7-q6"></td></tr>
+                            <tr><td>8</td><td><input type="radio" name="h8-q5"></td><td><input type="radio" name="h8-q5"></td><td><input type="text" class="tiny-table-input"></td><td><input type="radio" name="h8-q6"></td><td><input type="radio" name="h8-q6"></td></tr>
+                            <tr><td>9</td><td><input type="radio" name="h9-q5"></td><td><input type="radio" name="h9-q5"></td><td><input type="text" class="tiny-table-input"></td><td><input type="radio" name="h9-q6"></td><td><input type="radio" name="h9-q6"></td></tr>
+                            <tr><td>10</td><td><input type="radio" name="h10-q5"></td><td><input type="radio" name="h10-q5"></td><td><input type="text" class="tiny-table-input"></td><td><input type="radio" name="h10-q6"></td><td><input type="radio" name="h10-q6"></td></tr>
+                            <tr><td>11</td><td><input type="radio" name="h11-q5"></td><td><input type="radio" name="h11-q5"></td><td><input type="text" class="tiny-table-input"></td><td><input type="radio" name="h11-q6"></td><td><input type="radio" name="h11-q6"></td></tr>
+                            <tr><td>12</td><td><input type="radio" name="h12-q5"></td><td><input type="radio" name="h12-q5"></td><td><input type="text" class="tiny-table-input"></td><td><input type="radio" name="h12-q6"></td><td><input type="radio" name="h12-q6"></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section id="vivencia-language" class="card">
+            
+            <div class="question-block">
+                <p class="question-title">7. ¿Considera que hoy en día se habla la lengua originaria en?:</p>
+                <div class="table-scroll">
+                    <table class="language-frequency-table">
+                        <thead>
+                            <tr>
+                                <th>Espacio</th>
+                                <th>Mucho</th>
+                                <th>Poco</th>
+                                <th>Muy Poco</th>
+                                <th>Nada</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>¿Usted?</td><td><input type="radio" name="frec-usted"></td><td><input type="radio" name="frec-usted"></td><td><input type="radio" name="frec-usted"></td><td><input type="radio" name="frec-usted"></td></tr>
+                            <tr><td>Su familia</td><td><input type="radio" name="frec-familia"></td><td><input type="radio" name="frec-familia"></td><td><input type="radio" name="frec-familia"></td><td><input type="radio" name="frec-familia"></td></tr>
+                            <tr><td>La comunidad</td><td><input type="radio" name="frec-comunidad"></td><td><input type="radio" name="frec-comunidad"></td><td><input type="radio" name="frec-comunidad"></td><td><input type="radio" name="frec-comunidad"></td></tr>
+                            <tr><td>La organización</td><td><input type="radio" name="frec-organizacion"></td><td><input type="radio" name="frec-organizacion"></td><td><input type="radio" name="frec-organizacion"></td><td><input type="radio" name="frec-organizacion"></td></tr>
+                            <tr><td>En el mercado</td><td><input type="radio" name="frec-mercado"></td><td><input type="radio" name="frec-mercado"></td><td><input type="radio" name="frec-mercado"></td><td><input type="radio" name="frec-mercado"></td></tr>
+                            <tr><td>En las instituciones educativas</td><td><input type="radio" name="frec-escuelas"></td><td><input type="radio" name="frec-escuelas"></td><td><input type="radio" name="frec-escuelas"></td><td><input type="radio" name="frec-escuelas"></td></tr>
+                            <tr><td>En las asambleas comunitarias</td><td><input type="radio" name="frec-asambleas"></td><td><input type="radio" name="frec-asambleas"></td><td><input type="radio" name="frec-asambleas"></td><td><input type="radio" name="frec-asambleas"></td></tr>
+                            <tr><td>En los congresos indígenas regionales</td><td><input type="radio" name="frec-congresos"></td><td><input type="radio" name="frec-congresos"></td><td><input type="radio" name="frec-congresos"></td><td><input type="radio" name="frec-congresos"></td></tr>
+                            <tr><td>En la vivencia espiritual</td><td><input type="radio" name="frec-espiritual"></td><td><input type="radio" name="frec-espiritual"></td><td><input type="radio" name="frec-espiritual"></td><td><input type="radio" name="frec-espiritual"></td></tr>
+                            <tr><td>Otros Espacios</td><td><input type="radio" name="frec-otros"></td><td><input type="radio" name="frec-otros"></td><td><input type="radio" name="frec-otros"></td><td><input type="radio" name="frec-otros"></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-title">8. ¿En qué lengua se comunica con más facilidad?</p>
+            <section class="card">
+
+  <!-- 1. LENGUA ORIGINARIA -->
+  <fieldset class="lang-block">
+    <legend><strong>1. Lengua Originaria</strong></legend>
+
+    <!-- 1.1 Entender (a, d, e) -->
+    <div class="row">
+      <div class="skill">1.1 Entender</div>
+      <div class="options">
+        <label><input type="radio" name="entender_or" value="a" required> a. entiende bien</label>
+        <label><input type="radio" name="entender_or" value="d"> d. entiende sólo palabras</label>
+        <label><input type="radio" name="entender_or" value="e"> e. No entiende nada</label>
+      </div>
+    </div>
+
+    <!-- 1.2 Hablar (a,b,c,d,e) -->
+    <div class="row">
+      <div class="skill">1.2 Hablar</div>
+      <div class="options">
+        <label><input type="radio" name="hablar_or" value="a" required> a. habla bien</label>
+        <label><input type="radio" name="hablar_or" value="b"> b. habla bastante bien</label>
+        <label><input type="radio" name="hablar_or" value="c"> c. habla algo</label>
+        <label><input type="radio" name="hablar_or" value="d"> d. habla sólo palabras</label>
+        <label><input type="radio" name="hablar_or" value="e"> e. no habla nada</label>
+      </div>
+    </div>
+
+    <!-- 1.3 Leer (a,b,c,d,e) -->
+    <div class="row">
+      <div class="skill">1.3 Leer</div>
+      <div class="options">
+        <label><input type="radio" name="leer_or" value="a" required> a. lee bien</label>
+        <label><input type="radio" name="leer_or" value="b"> b. lee bastante bien</label>
+        <label><input type="radio" name="leer_or" value="c"> c. lee algo</label>
+        <label><input type="radio" name="leer_or" value="d"> d. lee solo palabras</label>
+        <label><input type="radio" name="leer_or" value="e"> e. no lee nada</label>
+      </div>
+    </div>
+
+    <!-- 1.4 Escribir (a,b,c,d,e) -->
+    <div class="row">
+      <div class="skill">1.4 Escribir</div>
+      <div class="options">
+        <label><input type="radio" name="escribir_or" value="a" required> a. escribe bien</label>
+        <label><input type="radio" name="escribir_or" value="b"> b. escribe bastante bien</label>
+        <label><input type="radio" name="escribir_or" value="c"> c. escribe algo</label>
+        <label><input type="radio" name="escribir_or" value="d"> d. escribe solo palabras</label>
+        <label><input type="radio" name="escribir_or" value="e"> e. no escribe nada</label>
+      </div>
+    </div>
+  </fieldset>
+
+  <!-- 2. ESPAÑOL -->
+  <fieldset class="lang-block">
+    <legend><strong>2. Español</strong></legend>
+
+    <!-- 2.1 Entender (a,b,c,d,e) -->
+    <div class="row">
+      <div class="skill">2.1 Entender</div>
+      <div class="options">
+        <label><input type="radio" name="entender_es" value="a" required> a. entiende bien</label>
+        <label><input type="radio" name="entender_es" value="b"> b. entiende bastante bien</label>
+        <label><input type="radio" name="entender_es" value="c"> c. entiende algo</label>
+        <label><input type="radio" name="entender_es" value="d"> d. entiende sólo palabras</label>
+        <label><input type="radio" name="entender_es" value="e"> e. No entiende nada</label>
+      </div>
+    </div>
+
+    <!-- 2.2 Hablar -->
+    <div class="row">
+      <div class="skill">2.2 Hablar</div>
+      <div class="options">
+        <label><input type="radio" name="hablar_es" value="a" required> a. habla bien</label>
+        <label><input type="radio" name="hablar_es" value="b"> b. habla bastante bien</label>
+        <label><input type="radio" name="hablar_es" value="c"> c. habla algo</label>
+        <label><input type="radio" name="hablar_es" value="d"> d. habla sólo palabras</label>
+        <label><input type="radio" name="hablar_es" value="e"> e. no habla nada</label>
+      </div>
+    </div>
+
+    <!-- 2.3 Leer -->
+    <div class="row">
+      <div class="skill">2.3 Leer</div>
+      <div class="options">
+        <label><input type="radio" name="leer_es" value="a" required> a. lee bien</label>
+        <label><input type="radio" name="leer_es" value="b"> b. lee bastante bien</label>
+        <label><input type="radio" name="leer_es" value="c"> c. lee algo</label>
+        <label><input type="radio" name="leer_es" value="d"> d. lee solo palabras</label>
+        <label><input type="radio" name="leer_es" value="e"> e. no lee nada</label>
+      </div>
+    </div>
+
+    <!-- 2.4 Escribir -->
+    <div class="row">
+      <div class="skill">2.4 Escribir</div>
+      <div class="options">
+        <label><input type="radio" name="escribir_es" value="a" required> a. escribe bien</label>
+        <label><input type="radio" name="escribir_es" value="b"> b. escribe bastante bien</label>
+        <label><input type="radio" name="escribir_es" value="c"> c. escribe algo</label>
+        <label><input type="radio" name="escribir_es" value="d"> d. escribe solo palabras</label>
+        <label><input type="radio" name="escribir_es" value="e"> e. no escribe nada</label>
+      </div>
+    </div>
+  </fieldset>
+
+  <!-- 3. OTRA LENGUA -->
+  <fieldset class="lang-block">
+    <legend><strong>3. Otra ¿Cuál?</strong></legend>
+    <input type="text" name="otra_nombre" placeholder="Nombre de la lengua" class="otra-input" />
+
+    <!-- 3.1 Entender (a,d,e) -->
+    <div class="row">
+      <div class="skill">3.1 Entender</div>
+      <div class="options">
+        <label><input type="radio" name="entender_ot" value="a"> a. entiende bien</label>
+        <label><input type="radio" name="entender_ot" value="d"> d. entiende sólo palabras</label>
+        <label><input type="radio" name="entender_ot" value="e"> e. No entiende nada</label>
+      </div>
+    </div>
+
+    <!-- 3.2 Hablar (a,d,e) -->
+    <div class="row">
+      <div class="skill">3.2 Hablar</div>
+      <div class="options">
+        <label><input type="radio" name="hablar_ot" value="a"> a. habla bien</label>
+        <label><input type="radio" name="hablar_ot" value="d"> d. habla sólo palabras</label>
+        <label><input type="radio" name="hablar_ot" value="e"> e. no habla nada</label>
+      </div>
+    </div>
+
+    <!-- 3.3 Leer (a,b,c,d,e) -->
+    <div class="row">
+      <div class="skill">3.3 Leer</div>
+      <div class="options">
+        <label><input type="radio" name="leer_ot" value="a"> a. lee bien</label>
+        <label><input type="radio" name="leer_ot" value="b"> b. lee bastante bien</label>
+        <label><input type="radio" name="leer_ot" value="c"> c. lee algo</label>
+        <label><input type="radio" name="leer_ot" value="d"> d. lee solo palabras</label>
+        <label><input type="radio" name="leer_ot" value="e"> e. no lee nada</label>
+      </div>
+    </div>
+
+    <!-- 3.4 Escribir (a,b,c,d,e) -->
+    <div class="row">
+      <div class="skill">3.4 Escribir</div>
+      <div class="options">
+        <label><input type="radio" name="escribir_ot" value="a"> a. escribe bien</label>
+        <label><input type="radio" name="escribir_ot" value="b"> b. escribe bastante bien</label>
+        <label><input type="radio" name="escribir_ot" value="c"> c. escribe algo</label>
+        <label><input type="radio" name="escribir_ot" value="d"> d. escribe solo palabras</label>
+        <label><input type="radio" name="escribir_ot" value="e"> e. no escribe nada</label>
+      </div>
+    </div>
+  </fieldset>
+</section>
+
+        
+            </div>
+        </section>
+
+        <section id="perception" class="card">
+           
+
+            <div class="question-block">
+                <p class="question-title">9. Para usted, ¿quiénes son los que más vivencian su lengua originaria?</p>
+                <table class="language-frequency-table age-group-table">
+                    <thead>
+                        <tr>
+                            <th>Grupo de Edad</th>
+                            <th>Mucho</th>
+                            <th>Poco</th>
+                            <th>Muy Poco</th>
+                            <th>Nada</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Niñas (os) (0-15 años)</td><td><input type="radio" name="vivencia-ninos"></td><td><input type="radio" name="vivencia-ninos"></td><td><input type="radio" name="vivencia-ninos"></td><td><input type="radio" name="vivencia-ninos"></td></tr>
+                        <tr><td>Jóvenes (16-28 años)</td><td><input type="radio" name="vivencia-jovenes"></td><td><input type="radio" name="vivencia-jovenes"></td><td><input type="radio" name="vivencia-jovenes"></td><td><input type="radio" name="vivencia-jovenes"></td></tr>
+                        <tr><td>Adultos (29-60 años)</td><td><input type="radio" name="vivencia-adultos"></td><td><input type="radio" name="vivencia-adultos"></td><td><input type="radio" name="vivencia-adultos"></td><td><input type="radio" name="vivencia-adultos"></td></tr>
+                        <tr><td>Mayoras (es) (60 años en adelante)</td><td><input type="radio" name="vivencia-mayores"></td><td><input type="radio" name="vivencia-mayores"></td><td><input type="radio" name="vivencia-mayores"></td><td><input type="radio" name="vivencia-mayores"></td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="question-block">
+                <p class="question-title">10. ¿A qué lengua cree que se le da mayor importancia en su comunidad?</p>
+                <div class="options-inline">
+                    <label><input type="radio" name="importancia"> Lengua Originaria</label>
+                    <label><input type="radio" name="importancia"> Otras lenguas <input type="text" class="short" placeholder="¿Cuál?"></label>
+                    <label><input type="radio" name="importancia"> No sabe/No responde</label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-title">11. ¿Cuáles son las principales causas que influyen en el debilitamiento de la lengua originaria?</p>
+                <div class="options-grid">
+                    <label><input type="checkbox"> Por la influencia religiosa</label>
+                    <label><input type="checkbox"> Por las TIC´s</label>
+                    <label><input type="checkbox"> La escuela</label>
+                    <label><input type="checkbox"> La Universidad</label>
+                    <label><input type="checkbox"> Migración a las ciudades</label>
+                    <label><input type="checkbox"> Desplazamiento forzado</label>
+                    <label><input type="checkbox"> Presencia de grupos armados</label>
+                    <label><input type="checkbox"> Conformación de pareja con persona externa</label>
+                    <label><input type="checkbox"> Preferencia por otras lenguas</label>
+                    <label><input type="checkbox"> Discriminación</label>
+                    <label><input type="checkbox"> No se vivencia la lengua en la familia</label>
+                    <label><input type="checkbox"> Actores Externos</label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-title">12. ¿Usted cómo se siente por no hablar y no entender su lengua originaria?</p>
+                <p class="note">(Aplica solo para No hablantes y No Entiende)</p>
+                <div class="options-inline">
+                    <label><input type="radio" name="sentimiento"> Bien</label>
+                    <label><input type="radio" name="sentimiento"> Avergonzado</label>
+                    <label><input type="radio" name="sentimiento"> Excluido</label>
+                    <label><input type="radio" name="sentimiento"> Aislado</label>
+                    <label><input type="radio" name="sentimiento"> Indiferente</label>
+                    <label><input type="radio" name="sentimiento"> Otro <input type="text" class="short" placeholder="¿Cuál?"></label>
+                </div>
+            </div>
+        </section>
+        
+        <section id="languages-in-life" class="card">
+         
+
+            <div class="question-block">
+                <p class="question-title">13. De acuerdo con el conocimiento y vivencia de la(s) lengua(s), ¿en qué lengua(s) realiza las siguientes acciones?</p>
+                <div class="table-scroll">
+                    <table class="language-in-life-table">
+                        <thead>
+                            <tr>
+                                <th>Acción</th>
+                                <th>Nasa yuwe</th>
+                                <th>Sia pedee</th>
+                                <th>Inga</th>
+                                <th>Namuy wam</th>
+                                <th>Kishu Wam</th>
+                                <th>Ampiu Wam</th>
+                                <th>Namtrik</th>
+                                <th>Español</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Piensa</td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td></tr>
+                            <tr><td>Aconseja</td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td></tr>
+                            <tr><td>Enamora</td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td></tr>
+                            <tr><td>Sueña</td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td></tr>
+                            <tr><td>Orienta</td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td></tr>
+                            <tr><td>Hace chistes</td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-title">14. ¿Utiliza usted redes sociales (Facebook, TikTok, WhatsApp, Instagram, etc.) para fortalecer las lenguas originarias?</p>
+                <div class="options-inline">
+                    <label><input type="radio" name="redes-uso"> Sí</label>
+                    <label><input type="radio" name="redes-uso"> No</label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-title">15. ¿Qué lengua originaria utiliza para comunicarse en las redes sociales?</p>
+                <div class="options-grid">
+                    <label><input type="checkbox"> Nasa yuwe</label>
+                    <label><input type="checkbox"> Sia pedee</label>
+                    <label><input type="checkbox"> Inga</label>
+                    <label><input type="checkbox"> Namuy wam</label>
+                    <label><input type="checkbox"> Kishu Wam</label>
+                    <label><input type="checkbox"> Ampiu Wam</label>
+                    <label><input type="checkbox"> Namtrik</label>
+                    <label><input type="checkbox"> Otra <input type="text" class="short" placeholder="¿Cuál?"></label>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <h2>Fin de la Encuesta</h2>
+        <div class="field-group full-width footer-fields">
+            <label>Hora:</label> <input type="text" class="short">
+            <label>Fecha de realización de la encuesta:</label> <input type="text" class="short">
+            <label>Duración:</label> <input type="text" class="short">
+        </div>
+        <div class="field-group full-width footer-fields">
+            <label>Espacio en donde se realizó:</label> <input type="text" class="extra-large">
+            <label>Nombre del encuestador:</label> <input type="text" class="extra-large">
+        </div>
+        <p class="copyright">Diseño para Levantamiento de Información Sociolingüística.</p>
+    </footer>
+<script type="text/javascript" src="js/script.js"></script>
+</body>
+</html>
